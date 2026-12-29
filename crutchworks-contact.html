@@ -649,13 +649,15 @@
   }
   h2.panel-label,h2.form-title{margin-top:0;font-weight:400;}
 </style>
+<link rel="stylesheet" href="assets/mobile-menu.css">
+<script src="assets/mobile-menu.js" defer></script>
 </head>
 <body>
 
 <!-- NAV -->
 <nav>
   <a href="index.html" class="nav-logo">CRUTCH<span>WORKS</span></a>
-  <ul class="nav-links">
+  <ul class="nav-links" id="site-menu">
     <li><a href="index.html">Home</a></li>
     <li><a href="index.html#services">Services</a></li>
     <li><a href="crutchworks-portfolio.html">Portfolio</a></li>
@@ -664,6 +666,7 @@
     <li><a href="crutchworks-contact.html" class="active">Contact</a></li>
   </ul>
   <a href="mailto:andrew@crutchworks.com" class="nav-cta">andrew@crutchworks.com</a>
+  <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span></button>
 </nav>
 
 <div class="page">
@@ -817,6 +820,7 @@
             <button type="button" class="chip" data-val="CAD Design">CAD Design</button>
             <button type="button" class="chip" data-val="Independent Review">Independent Review</button>
             <button type="button" class="chip" data-val="Defence Engineering">Defence</button>
+            <button type="button" class="chip" data-val="EWP Inspection">EWP Inspection</button>
             <button type="button" class="chip" data-val="Project Management">Project Mgmt</button>
             <button type="button" class="chip" data-val="Other">Other</button>
           </div>

@@ -747,12 +747,14 @@
   @media(max-width:900px){.svc-hero{padding:7rem 1.5rem 3rem;}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Defence Engineering", "description": "Wellington-based defence engineering consultancy. Independent design verification, FEA, ballistic analysis and standards compliance for primes, NZDF and procurement teams.", "url": "https://crutchworks.com/defence-engineering-nz.html", "provider": {"@type": "ProfessionalService", "name": "Crutchworks Ltd", "url": "https://crutchworks.com/"}, "areaServed": "NZ"}</script>
+<link rel="stylesheet" href="assets/mobile-menu.css">
+<script src="assets/mobile-menu.js" defer></script>
 </head>
 <body>
 
 <nav>
   <a href="index.html" class="nav-logo">CRUTCH<span>WORKS</span></a>
-  <ul class="nav-links">
+  <ul class="nav-links" id="site-menu">
     <li><a href="index.html#services">Services</a></li>
     <li><a href="index.html#capability">Capability</a></li>
     <li><a href="crutchworks-portfolio.html">Portfolio</a></li>
@@ -761,6 +763,7 @@
     <li><a href="crutchworks-contact.html">Contact</a></li>
   </ul>
   <a href="crutchworks-contact.html" class="nav-cta">Engage Us</a>
+  <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span></button>
 </nav>
 
 <section class="hero svc-hero">
